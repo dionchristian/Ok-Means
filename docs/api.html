@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OK-Means API Documentation</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        .class-header {
+            background-color: #ecf0f1;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #3498db;
+        }
+        .method {
+            margin: 15px 0;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+        }
+        .signature {
+            background-color: #f8f9fa;
+            padding: 5px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        .description {
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>OK-Means API Documentation</h1>
+        
+        <p>This documentation provides an overview of the main classes and methods in the OK-Means clustering algorithm.</p>
+        
+        <h2>Main Classes</h2>
+        
+        <div class="class-header">
+            <h3>OKMeans</h3>
+            <p>Main orchestrator class that combines clustering and optimization algorithms.</p>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public OKMeans(DataSender dataStor)</div>
+            <div class="description">Constructor that initializes the OK-Means algorithm with data.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public void init()</div>
+            <div class="description">Initializes and starts the clustering process using Simulated Annealing.</div>
+        </div>
+        
+        <div class="class-header">
+            <h3>K_Means</h3>
+            <p>Core K-Means clustering implementation with enhanced features.</p>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public void setDataReceiver(DataSender datastore)</div>
+            <div class="description">Sets the data receiver for the clustering algorithm.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public void start()</div>
+            <div class="description">Starts the clustering process.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">void clustering()</div>
+            <div class="description">Performs the main clustering iteration.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">boolean updateCluster()</div>
+            <div class="description">Updates cluster assignments based on distance calculations.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">double hitungJarak(double[] tuple, double[] vector)</div>
+            <div class="description">Calculates Euclidean distance between two data points.</div>
+        </div>
+        
+        <div class="class-header">
+            <h3>Simulated_Annealing</h3>
+            <p>Optimization algorithm using simulated annealing to improve clustering results.</p>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public void setDataReceiver(DataSender dataStore)</div>
+            <div class="description">Sets the data receiver for the optimization algorithm.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public void start()</div>
+            <div class="description">Starts the simulated annealing optimization process.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">double hitungEnergi(K_Means solusi)</div>
+            <div class="description">Calculates the energy (fitness) of a clustering solution.</div>
+        </div>
+        
+        <div class="class-header">
+            <h3>DataSender</h3>
+            <p>Central data management class that coordinates data flow between components.</p>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public String directory</div>
+            <div class="description">Path to the input data file.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public double[][] data</div>
+            <div class="description">The main data array containing student academic information.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public Cluster[] listCluster</div>
+            <div class="description">Array of clusters after the clustering process.</div>
+        </div>
+        
+        <div class="class-header">
+            <h3>Cluster</h3>
+            <p>Represents a single cluster with its data points and centroid.</p>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public void hitungMeans()</div>
+            <div class="description">Calculates the mean values for the cluster.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public void hitungCentroid()</div>
+            <div class="description">Calculates the centroid of the cluster.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">double hitungJarak(double[] tuple)</div>
+            <div class="description">Calculates distance from a point to the cluster mean.</div>
+        </div>
+        
+        <div class="class-header">
+            <h3>PCA</h3>
+            <p>Principal Component Analysis for dimensionality reduction and visualization.</p>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public PCA(double[][] input)</div>
+            <div class="description">Constructor that performs PCA on the input data.</div>
+        </div>
+        
+        <div class="method">
+            <div class="signature">public List<PrincipleComponent> getDominantComponents(int n)</div>
+            <div class="description">Returns the top n principal components.</div>
+        </div>
+        
+        <h2>Usage Flow</h2>
+        
+        <ol>
+            <li>User selects input file through GUI (halamanUtama)</li>
+            <li>Data is loaded and stored in DataSender object</li>
+            <li>Simulated_Annealing is initialized with the data</li>
+            <li>Simulated_Annealing creates K_Means instances and optimizes them</li>
+            <li>PCA is applied for dimensionality reduction</li>
+            <li>Results are visualized and saved to output.txt</li>
+        </ol>
+        
+        <h2>Dependencies</h2>
+        
+        <ul>
+            <li>Apache POI - for Excel file processing</li>
+            <li>JFreeChart - for scatter plot visualization</li>
+            <li>Jama - for matrix operations in PCA</li>
+            <li>Swing - for GUI components</li>
+        </ul>
+    </div>
+</body>
+</html>

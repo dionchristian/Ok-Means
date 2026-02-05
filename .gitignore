@@ -1,0 +1,44 @@
+# NetBeans
+build/
+dist/
+nbproject/private/
+nbproject/build-impl.xml
+nbproject/genfiles.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Output files
+output.txt
+output*.txt
+*.txt
+Gambar/
+test/output.txt
+test/output*.txt
+
+# Compiled files (if not needed in repo)
+*.class
+
+# Local configuration
+.settings/
+local.properties
