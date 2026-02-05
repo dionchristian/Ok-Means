@@ -1,0 +1,306 @@
+Cluster ke-1
+Data ke-2 dengan isi : [8.0, 66.0, 68.0] Outlier
+Data ke-9 dengan isi : [0.0, 59.0, 60.0] Outlier
+Data ke-15 dengan isi : [6.0, 78.0, 78.0] Outlier
+Data ke-21 dengan isi : [14.0, 64.0, 71.0] Outlier
+Data ke-49 dengan isi : [13.0, 73.0, 81.0] Outlier
+Data ke-59 dengan isi : [7.0, 74.0, 82.0] Outlier
+Data ke-63 dengan isi : [5.0, 61.0, 65.0] Outlier
+Data ke-79 dengan isi : [37.0, 67.0, 77.0] Outlier
+Data ke-115 dengan isi : [37.0, 69.0, 77.0] Outlier
+Data ke-128 dengan isi : [13.0, 60.0, 62.0] Outlier
+Data ke-139 dengan isi : [32.0, 63.0, 73.0] Outlier
+Data ke-141 dengan isi : [26.0, 75.0, 76.0] Outlier
+Data ke-142 dengan isi : [12.0, 68.0, 75.0] Outlier
+Data ke-162 dengan isi : [6.0, 69.0, 73.0] Outlier
+Data ke-167 dengan isi : [12.0, 59.0, 64.0] Outlier
+Data ke-195 dengan isi : [8.0, 56.0, 56.0] Outlier
+Data ke-198 dengan isi : [8.0, 71.0, 78.0] Outlier
+Data ke-218 dengan isi : [4.0, 72.0, 81.0] Outlier
+Data ke-228 dengan isi : [17.0, 63.0, 63.0] Outlier
+Data ke-230 dengan isi : [9.0, 76.0, 83.0] Outlier
+Data ke-236 dengan isi : [34.0, 57.0, 66.0]
+Data ke-241 dengan isi : [16.0, 54.0, 60.0] Outlier
+Data ke-254 dengan isi : [14.0, 74.0, 81.0] Outlier
+Data ke-255 dengan isi : [19.0, 61.0, 68.0] Outlier
+Data ke-259 dengan isi : [32.0, 70.0, 77.0] Outlier
+Data ke-262 dengan isi : [0.0, 70.0, 76.0] Outlier
+Data ke-263 dengan isi : [5.0, 59.0, 61.0] Outlier
+Data ke-265 dengan isi : [15.0, 53.0, 63.0] Outlier
+Data ke-266 dengan isi : [13.0, 63.0, 67.0] Outlier
+Data ke-278 dengan isi : [16.0, 63.0, 69.0] Outlier
+Data ke-280 dengan isi : [0.0, 68.0, 69.0] Outlier
+Data ke-283 dengan isi : [39.0, 66.0, 76.0] Outlier
+Data ke-287 dengan isi : [37.0, 62.0, 72.0] Outlier
+Data ke-293 dengan isi : [30.0, 66.0, 66.0] Outlier
+Data ke-1 dengan isi : [40.0, 49.0, 52.0]
+Data ke-3 dengan isi : [36.0, 51.0, 60.0]
+Data ke-7 dengan isi : [16.0, 48.0, 58.0] Outlier
+Data ke-14 dengan isi : [32.0, 55.0, 57.0]
+Data ke-19 dengan isi : [46.0, 53.0, 59.0]
+Data ke-31 dengan isi : [55.0, 57.0, 64.0] Outlier
+Data ke-39 dengan isi : [41.0, 60.0, 62.0]
+Data ke-40 dengan isi : [20.0, 53.0, 56.0]
+Data ke-45 dengan isi : [27.0, 53.0, 61.0]
+Data ke-52 dengan isi : [28.0, 40.0, 43.0]
+Data ke-74 dengan isi : [49.0, 66.0, 69.0] Outlier
+Data ke-78 dengan isi : [11.0, 29.0, 34.0] Outlier
+Data ke-86 dengan isi : [1.0, 17.0, 24.0] Outlier
+Data ke-88 dengan isi : [2.0, 39.0, 39.0] Outlier
+Data ke-89 dengan isi : [53.0, 67.0, 68.0] Outlier
+Data ke-91 dengan isi : [49.0, 49.0, 52.0]
+Data ke-93 dengan isi : [15.0, 30.0, 31.0] Outlier
+Data ke-106 dengan isi : [55.0, 67.0, 71.0] Outlier
+Data ke-109 dengan isi : [8.0, 43.0, 46.0] Outlier
+Data ke-117 dengan isi : [48.0, 69.0, 71.0] Outlier
+Data ke-122 dengan isi : [5.0, 20.0, 21.0] Outlier
+Data ke-129 dengan isi : [48.0, 51.0, 56.0]
+Data ke-155 dengan isi : [57.0, 57.0, 57.0] Outlier
+Data ke-157 dengan isi : [5.0, 17.0, 23.0] Outlier
+Data ke-173 dengan isi : [34.0, 100.0, 4.0] Outlier
+Data ke-184 dengan isi : [4.0, 48.0, 58.0] Outlier
+Data ke-191 dengan isi : [57.0, 53.0, 62.0] Outlier
+Data ke-193 dengan isi : [44.0, 55.0, 56.0]
+Data ke-194 dengan isi : [36.0, 57.0, 62.0]
+Data ke-196 dengan isi : [11.0, 49.0, 52.0] Outlier
+Data ke-204 dengan isi : [21.0, 52.0, 56.0]
+Data ke-207 dengan isi : [10.0, 25.0, 29.0] Outlier
+Data ke-214 dengan isi : [42.0, 61.0, 61.0]
+Data ke-217 dengan isi : [5.0, 44.0, 53.0] Outlier
+Data ke-232 dengan isi : [21.0, 28.0, 36.0] Outlier
+Data ke-250 dengan isi : [58.0, 58.0, 62.0] Outlier
+Data ke-252 dengan isi : [20.0, 51.0, 59.0]
+Data ke-256 dengan isi : [20.0, 52.0, 61.0]
+Data ke-258 dengan isi : [12.0, 39.0, 41.0] Outlier
+Data ke-272 dengan isi : [43.0, 48.0, 48.0]
+Data ke-289 dengan isi : [37.0, 49.0, 55.0]
+Data ke-6 dengan isi : [20.0, 0.0, 6.0] Outlier
+Data ke-8 dengan isi : [28.0, 9.0, 19.0] Outlier
+Data ke-10 dengan isi : [17.0, 27.0, 27.0] Outlier
+Data ke-12 dengan isi : [71.0, 67.0, 70.0] Outlier
+Data ke-36 dengan isi : [3.0, 12.0, 17.0] Outlier
+Data ke-42 dengan isi : [3.0, 3.0, 4.0] Outlier
+Data ke-66 dengan isi : [11.0, 1.0, 7.0] Outlier
+Data ke-69 dengan isi : [41.0, 28.0, 34.0] Outlier
+Data ke-70 dengan isi : [8.0, 5.0, 13.0] Outlier
+Data ke-84 dengan isi : [40.0, 40.0, 47.0]
+Data ke-87 dengan isi : [16.0, 17.0, 20.0] Outlier
+Data ke-90 dengan isi : [19.0, 23.0, 31.0] Outlier
+Data ke-95 dengan isi : [65.0, 61.0, 62.0] Outlier
+Data ke-96 dengan isi : [24.0, 21.0, 27.0] Outlier
+Data ke-97 dengan isi : [53.0, 40.0, 45.0] Outlier
+Data ke-102 dengan isi : [18.0, 9.0, 18.0] Outlier
+Data ke-105 dengan isi : [5.0, 10.0, 19.0] Outlier
+Data ke-107 dengan isi : [47.0, 42.0, 46.0]
+Data ke-114 dengan isi : [51.0, 38.0, 46.0]
+Data ke-119 dengan isi : [64.0, 63.0, 73.0] Outlier
+Data ke-133 dengan isi : [24.0, 27.0, 30.0] Outlier
+Data ke-143 dengan isi : [7.0, 9.0, 12.0] Outlier
+Data ke-148 dengan isi : [8.0, 13.0, 18.0] Outlier
+Data ke-163 dengan isi : [42.0, 35.0, 41.0]
+Data ke-164 dengan isi : [25.0, 9.0, 17.0] Outlier
+Data ke-176 dengan isi : [34.0, 27.0, 29.0] Outlier
+Data ke-178 dengan isi : [63.0, 49.0, 59.0] Outlier
+Data ke-180 dengan isi : [20.0, 16.0, 17.0] Outlier
+Data ke-189 dengan isi : [20.0, 2.0, 6.0] Outlier
+Data ke-209 dengan isi : [44.0, 41.0, 45.0]
+Data ke-215 dengan isi : [17.0, 10.0, 17.0] Outlier
+Data ke-229 dengan isi : [62.0, 47.0, 54.0] Outlier
+Data ke-233 dengan isi : [37.0, 35.0, 39.0] Outlier
+Data ke-237 dengan isi : [35.0, 16.0, 24.0] Outlier
+Data ke-243 dengan isi : [4.0, 5.0, 15.0] Outlier
+Data ke-267 dengan isi : [34.0, 14.0, 20.0] Outlier
+Data ke-274 dengan isi : [56.0, 52.0, 52.0]
+Data ke-277 dengan isi : [3.0, 10.0, 15.0] Outlier
+Data ke-296 dengan isi : [30.0, 34.0, 34.0] Outlier
+Data ke-298 dengan isi : [33.0, 28.0, 28.0] Outlier
+
+Cluster ke-2
+Data ke-13 dengan isi : [68.0, 18.0, 28.0] Outlier
+Data ke-20 dengan isi : [27.0, 6.0, 9.0] Outlier
+Data ke-25 dengan isi : [35.0, 4.0, 6.0] Outlier
+Data ke-26 dengan isi : [43.0, 8.0, 9.0] Outlier
+Data ke-34 dengan isi : [58.0, 8.0, 18.0] Outlier
+Data ke-37 dengan isi : [50.0, 4.0, 13.0] Outlier
+Data ke-38 dengan isi : [72.0, 36.0, 36.0]
+Data ke-41 dengan isi : [84.0, 6.0, 16.0] Outlier
+Data ke-43 dengan isi : [78.0, 14.0, 21.0] Outlier
+Data ke-44 dengan isi : [83.0, 7.0, 13.0] Outlier
+Data ke-47 dengan isi : [66.0, 35.0, 44.0]
+Data ke-71 dengan isi : [80.0, 14.0, 14.0] Outlier
+Data ke-73 dengan isi : [52.0, 23.0, 28.0] Outlier
+Data ke-80 dengan isi : [61.0, 11.0, 12.0] Outlier
+Data ke-82 dengan isi : [50.0, 25.0, 29.0] Outlier
+Data ke-83 dengan isi : [59.0, 39.0, 41.0] Outlier
+Data ke-85 dengan isi : [40.0, 4.0, 4.0] Outlier
+Data ke-94 dengan isi : [77.0, 16.0, 16.0] Outlier
+Data ke-98 dengan isi : [93.0, 6.0, 12.0] Outlier
+Data ke-100 dengan isi : [61.0, 33.0, 39.0]
+Data ke-101 dengan isi : [89.0, 0.0, 2.0] Outlier
+Data ke-126 dengan isi : [27.0, 1.0, 2.0] Outlier
+Data ke-134 dengan isi : [46.0, 8.0, 17.0] Outlier
+Data ke-136 dengan isi : [41.0, 16.0, 25.0] Outlier
+Data ke-137 dengan isi : [47.0, 8.0, 16.0] Outlier
+Data ke-138 dengan isi : [80.0, 17.0, 18.0] Outlier
+Data ke-140 dengan isi : [88.0, 16.0, 17.0] Outlier
+Data ke-146 dengan isi : [81.0, 15.0, 21.0] Outlier
+Data ke-149 dengan isi : [46.0, 9.0, 12.0] Outlier
+Data ke-152 dengan isi : [47.0, 9.0, 11.0] Outlier
+Data ke-160 dengan isi : [63.0, 18.0, 19.0] Outlier
+Data ke-165 dengan isi : [84.0, 19.0, 28.0] Outlier
+Data ke-166 dengan isi : [76.0, 21.0, 21.0] Outlier
+Data ke-169 dengan isi : [53.0, 34.0, 34.0] Outlier
+Data ke-172 dengan isi : [57.0, 20.0, 28.0] Outlier
+Data ke-174 dengan isi : [36.0, 15.0, 21.0] Outlier
+Data ke-181 dengan isi : [89.0, 11.0, 16.0] Outlier
+Data ke-186 dengan isi : [26.0, 1.0, 4.0] Outlier
+Data ke-190 dengan isi : [95.0, 7.0, 12.0] Outlier
+Data ke-205 dengan isi : [90.0, 15.0, 19.0] Outlier
+Data ke-213 dengan isi : [66.0, 25.0, 28.0]
+Data ke-231 dengan isi : [78.0, 0.0, 1.0] Outlier
+Data ke-234 dengan isi : [76.0, 26.0, 31.0]
+Data ke-240 dengan isi : [76.0, 21.0, 23.0] Outlier
+Data ke-247 dengan isi : [81.0, 24.0, 30.0]
+Data ke-257 dengan isi : [64.0, 25.0, 35.0]
+Data ke-261 dengan isi : [45.0, 10.0, 17.0] Outlier
+Data ke-269 dengan isi : [49.0, 27.0, 28.0] Outlier
+Data ke-279 dengan isi : [76.0, 1.0, 8.0] Outlier
+Data ke-281 dengan isi : [51.0, 30.0, 38.0] Outlier
+Data ke-284 dengan isi : [61.0, 1.0, 8.0] Outlier
+Data ke-285 dengan isi : [51.0, 1.0, 7.0] Outlier
+Data ke-292 dengan isi : [69.0, 16.0, 18.0] Outlier
+Data ke-299 dengan isi : [71.0, 34.0, 40.0]
+Data ke-23 dengan isi : [89.0, 55.0, 55.0] Outlier
+Data ke-30 dengan isi : [90.0, 24.0, 34.0] Outlier
+Data ke-32 dengan isi : [90.0, 31.0, 31.0]
+Data ke-46 dengan isi : [97.0, 37.0, 37.0] Outlier
+Data ke-55 dengan isi : [97.0, 37.0, 47.0] Outlier
+Data ke-61 dengan isi : [80.0, 35.0, 38.0]
+Data ke-67 dengan isi : [83.0, 58.0, 64.0] Outlier
+Data ke-68 dengan isi : [76.0, 50.0, 53.0] Outlier
+Data ke-72 dengan isi : [100.0, 59.0, 62.0] Outlier
+Data ke-77 dengan isi : [71.0, 42.0, 42.0]
+Data ke-108 dengan isi : [76.0, 41.0, 47.0]
+Data ke-110 dengan isi : [95.0, 29.0, 39.0] Outlier
+Data ke-112 dengan isi : [91.0, 35.0, 44.0]
+Data ke-118 dengan isi : [65.0, 53.0, 53.0] Outlier
+Data ke-120 dengan isi : [70.0, 46.0, 48.0] Outlier
+Data ke-124 dengan isi : [93.0, 43.0, 52.0] Outlier
+Data ke-125 dengan isi : [62.0, 45.0, 51.0] Outlier
+Data ke-127 dengan isi : [97.0, 53.0, 53.0] Outlier
+Data ke-131 dengan isi : [69.0, 54.0, 62.0] Outlier
+Data ke-135 dengan isi : [81.0, 51.0, 59.0] Outlier
+Data ke-144 dengan isi : [80.0, 57.0, 67.0] Outlier
+Data ke-145 dengan isi : [85.0, 47.0, 51.0] Outlier
+Data ke-147 dengan isi : [79.0, 32.0, 39.0]
+Data ke-150 dengan isi : [84.0, 40.0, 40.0]
+Data ke-153 dengan isi : [75.0, 32.0, 41.0]
+Data ke-156 dengan isi : [90.0, 51.0, 61.0] Outlier
+Data ke-158 dengan isi : [71.0, 47.0, 47.0]
+Data ke-171 dengan isi : [90.0, 52.0, 59.0] Outlier
+Data ke-175 dengan isi : [91.0, 45.0, 51.0] Outlier
+Data ke-185 dengan isi : [91.0, 23.0, 29.0] Outlier
+Data ke-200 dengan isi : [70.0, 50.0, 56.0] Outlier
+Data ke-202 dengan isi : [79.0, 35.0, 39.0]
+Data ke-212 dengan isi : [76.0, 34.0, 42.0]
+Data ke-216 dengan isi : [87.0, 29.0, 34.0]
+Data ke-219 dengan isi : [88.0, 24.0, 31.0]
+Data ke-222 dengan isi : [95.0, 52.0, 56.0] Outlier
+Data ke-224 dengan isi : [84.0, 51.0, 54.0] Outlier
+Data ke-225 dengan isi : [98.0, 20.0, 24.0] Outlier
+Data ke-227 dengan isi : [70.0, 53.0, 58.0] Outlier
+Data ke-238 dengan isi : [77.0, 35.0, 45.0]
+Data ke-244 dengan isi : [75.0, 35.0, 38.0]
+Data ke-245 dengan isi : [100.0, 25.0, 32.0] Outlier
+Data ke-260 dengan isi : [85.0, 40.0, 42.0]
+Data ke-264 dengan isi : [95.0, 100.0, 7.0] Outlier
+Data ke-268 dengan isi : [99.0, 31.0, 38.0] Outlier
+Data ke-282 dengan isi : [99.0, 43.0, 51.0] Outlier
+Data ke-286 dengan isi : [97.0, 24.0, 28.0] Outlier
+Data ke-290 dengan isi : [90.0, 49.0, 55.0] Outlier
+Data ke-291 dengan isi : [71.0, 53.0, 58.0] Outlier
+Data ke-294 dengan isi : [76.0, 35.0, 36.0]
+Data ke-17 dengan isi : [88.0, 65.0, 71.0] Outlier
+Data ke-253 dengan isi : [91.0, 68.0, 68.0] Outlier
+Data ke-297 dengan isi : [77.0, 61.0, 70.0] Outlier
+
+Cluster ke-3
+Data ke-4 dengan isi : [62.0, 83.0, 85.0] Outlier
+Data ke-11 dengan isi : [49.0, 70.0, 80.0] Outlier
+Data ke-18 dengan isi : [59.0, 69.0, 76.0] Outlier
+Data ke-28 dengan isi : [96.0, 76.0, 76.0] Outlier
+Data ke-29 dengan isi : [85.0, 94.0, 94.0] Outlier
+Data ke-35 dengan isi : [74.0, 90.0, 98.0] Outlier
+Data ke-48 dengan isi : [91.0, 77.0, 81.0] Outlier
+Data ke-50 dengan isi : [74.0, 79.0, 82.0] Outlier
+Data ke-53 dengan isi : [73.0, 82.0, 85.0] Outlier
+Data ke-56 dengan isi : [78.0, 79.0, 82.0] Outlier
+Data ke-57 dengan isi : [88.0, 90.0, 94.0] Outlier
+Data ke-58 dengan isi : [88.0, 84.0, 90.0] Outlier
+Data ke-65 dengan isi : [73.0, 65.0, 75.0] Outlier
+Data ke-76 dengan isi : [88.0, 70.0, 74.0] Outlier
+Data ke-81 dengan isi : [68.0, 77.0, 80.0] Outlier
+Data ke-92 dengan isi : [56.0, 78.0, 79.0] Outlier
+Data ke-103 dengan isi : [94.0, 95.0, 98.0] Outlier
+Data ke-116 dengan isi : [91.0, 74.0, 77.0] Outlier
+Data ke-121 dengan isi : [72.0, 68.0, 75.0] Outlier
+Data ke-130 dengan isi : [87.0, 95.0, 98.0] Outlier
+Data ke-132 dengan isi : [85.0, 87.0, 93.0] Outlier
+Data ke-151 dengan isi : [94.0, 75.0, 75.0] Outlier
+Data ke-159 dengan isi : [99.0, 89.0, 97.0] Outlier
+Data ke-161 dengan isi : [81.0, 81.0, 82.0] Outlier
+Data ke-168 dengan isi : [52.0, 75.0, 82.0] Outlier
+Data ke-170 dengan isi : [76.0, 76.0, 80.0] Outlier
+Data ke-187 dengan isi : [72.0, 99.0, 104.0] Outlier
+Data ke-188 dengan isi : [51.0, 75.0, 75.0] Outlier
+Data ke-197 dengan isi : [69.0, 99.0, 102.0] Outlier
+Data ke-199 dengan isi : [90.0, 93.0, 95.0] Outlier
+Data ke-201 dengan isi : [88.0, 84.0, 93.0] Outlier
+Data ke-239 dengan isi : [81.0, 87.0, 94.0] Outlier
+Data ke-242 dengan isi : [87.0, 92.0, 101.0] Outlier
+Data ke-246 dengan isi : [97.0, 73.0, 76.0] Outlier
+Data ke-251 dengan isi : [96.0, 77.0, 79.0] Outlier
+Data ke-271 dengan isi : [80.0, 83.0, 83.0] Outlier
+Data ke-273 dengan isi : [85.0, 70.0, 80.0] Outlier
+Data ke-276 dengan isi : [93.0, 81.0, 84.0] Outlier
+Data ke-300 dengan isi : [57.0, 86.0, 88.0]
+Data ke-5 dengan isi : [21.0, 96.0, 104.0] Outlier
+Data ke-22 dengan isi : [22.0, 92.0, 99.0] Outlier
+Data ke-24 dengan isi : [48.0, 97.0, 97.0]
+Data ke-33 dengan isi : [57.0, 92.0, 97.0]
+Data ke-51 dengan isi : [46.0, 82.0, 89.0] Outlier
+Data ke-54 dengan isi : [25.0, 98.0, 105.0] Outlier
+Data ke-60 dengan isi : [40.0, 80.0, 83.0] Outlier
+Data ke-62 dengan isi : [38.0, 83.0, 83.0] Outlier
+Data ke-64 dengan isi : [36.0, 97.0, 106.0] Outlier
+Data ke-99 dengan isi : [27.0, 91.0, 96.0] Outlier
+Data ke-104 dengan isi : [49.0, 80.0, 90.0] Outlier
+Data ke-111 dengan isi : [45.0, 96.0, 97.0]
+Data ke-123 dengan isi : [46.0, 98.0, 107.0]
+Data ke-154 dengan isi : [35.0, 95.0, 105.0] Outlier
+Data ke-182 dengan isi : [42.0, 91.0, 96.0]
+Data ke-183 dengan isi : [54.0, 85.0, 88.0]
+Data ke-192 dengan isi : [47.0, 75.0, 83.0] Outlier
+Data ke-203 dengan isi : [60.0, 89.0, 95.0]
+Data ke-206 dengan isi : [49.0, 93.0, 99.0]
+Data ke-208 dengan isi : [48.0, 90.0, 94.0]
+Data ke-210 dengan isi : [47.0, 87.0, 94.0]
+Data ke-221 dengan isi : [18.0, 90.0, 100.0] Outlier
+Data ke-223 dengan isi : [36.0, 81.0, 88.0] Outlier
+Data ke-226 dengan isi : [54.0, 88.0, 88.0]
+Data ke-235 dengan isi : [23.0, 94.0, 98.0] Outlier
+Data ke-248 dengan isi : [37.0, 96.0, 96.0] Outlier
+Data ke-249 dengan isi : [39.0, 87.0, 94.0] Outlier
+Data ke-270 dengan isi : [61.0, 92.0, 97.0]
+Data ke-275 dengan isi : [53.0, 81.0, 85.0] Outlier
+Data ke-295 dengan isi : [53.0, 92.0, 100.0]
+Data ke-16 dengan isi : [39.0, 76.0, 82.0] Outlier
+Data ke-27 dengan isi : [26.0, 80.0, 86.0] Outlier
+Data ke-75 dengan isi : [12.0, 81.0, 83.0] Outlier
+Data ke-113 dengan isi : [20.0, 82.0, 86.0] Outlier
+Data ke-177 dengan isi : [0.0, 95.0, 99.0] Outlier
+Data ke-179 dengan isi : [16.0, 93.0, 93.0] Outlier
+Data ke-211 dengan isi : [1.0, 99.0, 99.0] Outlier
+Data ke-220 dengan isi : [30.0, 82.0, 84.0] Outlier
+Data ke-288 dengan isi : [20.0, 88.0, 88.0] Outlier
+
