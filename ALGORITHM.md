@@ -1,151 +1,34 @@
-# OK-Means Algorithm Documentation
+# Algorithm notes
 
-## Introduction
+## Clustering objective
 
-OK-Means (Optimized K-Means) is an enhanced clustering algorithm that combines traditional K-Means clustering with Simulated Annealing optimization to improve the quality of clustering results, particularly for academic performance analysis of students.
+Ok-Means standardizes each feature by its mean and population standard deviation. Constant features contribute zero to distance. It minimizes **inertia**, the sum of squared Euclidean distances from rows to their assigned cluster means in standardized space. Lower inertia measures compactness in this space. It does not measure predictive value, student performance, or external clustering accuracy.
 
-## Background
+All methods start with the same seeded K-means++ initialization and Lloyd's assignment and mean-update steps. If a cluster empties, it receives the farthest eligible point from a cluster that can spare one. A single fit stops when assignments stabilize or after 100 iterations. Reported cluster means are converted back to their original feature units.
 
-Traditional K-Means clustering suffers from several limitations:
-- Sensitivity to initial cluster centers
-- Tendency to converge to local optima
-- Difficulty in determining optimal number of clusters
-- Poor handling of outliers
+| Method | Search |
+| --- | --- |
+| `kmeans` | Return the initial K-means++ fit. |
+| `restarts` | Fit from a new K-means++ initialization on each additional trial and retain the lowest-inertia fit. |
+| `anneal` | Replace one randomly selected center in the current fit with a random input point, then refine with Lloyd's algorithm. Always accept a fit with lower or equal inertia as the new current state. Accept uphill moves with probability `exp(-increase / temperature)`. |
 
-The OK-Means algorithm addresses these issues by incorporating Simulated Annealing optimization to find better cluster configurations.
+Annealing starts with temperature `initial inertia / k` and multiplies it by `0.95` after each trial. It exports the lowest-inertia fit seen across the initial fit and all trials. A zero-inertia fit ends the search early for either multi-trial method.
 
-## Algorithm Components
+## Outliers and visualization
 
-### 1. K-Means Implementation
+A point is flagged if its distance from its assigned mean exceeds its cluster's mean distance by more than two population standard deviations. Clusters with fewer than three points are skipped. This descriptive flag has no effect on the fit.
 
-The K-Means component implements the classic Lloyd's algorithm:
+The desktop view projects standardized rows onto the two leading covariance eigenvectors using JAMA. PCA changes only the displayed coordinates. For one feature, the view places the standardized values along the first axis.
 
-```java
-void clustering() {
-    // Initialize random cluster centers
-    // Assign data points to nearest cluster
-    // Recalculate cluster centers
-    // Repeat until convergence or max iterations
-}
+## Compare the methods
+
+Use the same input, cluster count, seed, and preprocessing. For annealing versus random restarts, use the same number of extra trials. A common trial count means the same number of allowed fits, while runtime can differ. For example:
+
+```sh
+for method in kmeans restarts anneal; do
+  java -jar target/ok-means.jar examples/student-scores.csv \
+    --header --id-column 1 --clusters 3 --seed 42 --method "$method" --steps 50
+done
 ```
 
-Key features:
-- Calculates Euclidean distances between data points and cluster centroids
-- Updates cluster membership based on minimum distance
-- Computes new centroids as mean of assigned points
-- Includes outlier detection based on distance thresholds
-
-### 2. Simulated Annealing Optimization
-
-The Simulated Annealing component optimizes the clustering process:
-
-```java
-do {
-    // Generate new solution
-    solusiBerikutnya = kemungkinanSolusiBerikutnya(solusi);
-    energiSolusiBerikutnya = hitungEnergi(solusiBerikutnya);
-    
-    // Accept or reject new solution based on probability
-    if (acceptNewSolution()) {
-        solusi = solusiBerikutnya;
-        energi = energiSolusiBerikutnya;
-    }
-    
-    // Cool down temperature
-    suhuSekarang = suhuSekarang * alpha;
-} while (condition);
-```
-
-Parameters:
-- Initial Temperature: 10000.0
-- Cooling Rate (α): 0.995
-- Maximum Iterations: 1,000,000
-- Minimum Temperature: 0.0001
-
-### 3. Energy Function
-
-The energy function is defined as:
-```
-Energy = Number of Outliers
-```
-
-Lower energy indicates better clustering (fewer outliers detected).
-
-### 4. Outlier Detection
-
-Outliers are identified using the formula:
-```
-If distance(data_point, cluster_centroid) * 2 > StandardDeviation(cluster)
-Then mark as outlier
-```
-
-## PCA Integration
-
-Principal Component Analysis is used to reduce high-dimensional data to 2D for visualization:
-
-1. Compute covariance matrix of the data
-2. Perform eigenvalue decomposition
-3. Select top 2 principal components
-4. Transform data to 2D space for plotting
-
-## Implementation Details
-
-### Data Structures
-
-- **DataStore**: Stores individual data points with ID, values, and status
-- **Cluster**: Contains cluster information including centroid and member points
-- **DataSender**: Coordinates data flow between components
-
-### Key Methods
-
-#### K_Means Class
-- `start()`: Main entry point for clustering
-- `clustering()`: Performs the clustering iteration
-- `updateCluster()`: Checks for and performs cluster updates
-- `hitungJarak()`: Calculates Euclidean distance between points
-- `nilaiStandardDeviation()`: Computes standard deviation for outlier detection
-- `tandaiOutlier()`: Marks outliers based on distance criteria
-
-#### Simulated_Annealing Class
-- `start()`: Main SA loop implementation
-- `buatSolusiAwal()`: Creates initial solution
-- `kemungkinanSolusiBerikutnya()`: Generates new candidate solution
-- `hitungEnergi()`: Computes energy of a solution
-- `mulaiScatterPlot()`: Initiates visualization
-
-#### PCA Class
-- `getDominantComponents()`: Retrieves principal components
-- `getCovariance()`: Computes covariance matrix
-- `getMeanAdjusted()`: Adjusts data by mean subtraction
-
-## Visualization
-
-The algorithm provides scatter plot visualization using JFreeChart:
-- Different colors represent different clusters
-- Black dots represent cluster centroids
-- White dots represent outliers
-- Labels show percentage of data in each cluster
-
-## Performance Considerations
-
-- The algorithm uses a stopping condition based on temperature threshold
-- Large datasets may require adjustment of cooling rate and maximum iterations
-- Memory usage increases with number of clusters and data points
-- PCA computation can be intensive for high-dimensional data
-
-## Use Cases
-
-The OK-Means algorithm is particularly effective for:
-- Academic performance analysis and grouping students
-- Customer segmentation
-- Market research clustering
-- Any scenario where traditional K-Means fails due to poor initialization
-
-## Future Improvements
-
-Potential enhancements include:
-- Dynamic cluster number determination
-- Alternative distance metrics
-- Parallel processing support
-- Better visualization options
-- Performance optimization for large datasets
+On your own data, repeat across several seeds and compare final inertia and runtime. Use independent evidence if your application needs conclusions about cluster quality. The example verifies the workflow and illustrates these comparisons. It cannot establish a general advantage for annealing.
