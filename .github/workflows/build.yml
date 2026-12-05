@@ -15,8 +15,8 @@ jobs:
       matrix:
         java: [17, 21]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: ${{ matrix.java }}
@@ -27,7 +27,7 @@ jobs:
           java -Djava.awt.headless=true -jar target/ok-means.jar examples/student-scores.csv \
             --header --id-column 1 --academic-labels --output "${RUNNER_TEMP}/assignments.csv"
           test "$(wc -l < "${RUNNER_TEMP}/assignments.csv")" -eq 19
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: matrix.java == 17
         with:
           name: ok-means-jar
