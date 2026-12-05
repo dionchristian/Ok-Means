@@ -1,34 +1,13 @@
 # Changelog
 
-All notable changes to the OK-Means project will be documented in this file.
+## Unreleased
 
-## [Unreleased]
+- Package the maintained desktop app and CLI in one runnable JAR for Java 17+.
+- Import CSV, XLS, and XLSX with optional header and ID columns. Export row assignments as CSV.
+- Use K-means++ with mean centers, then optionally refine with simulated annealing or random restarts. Preserve the best fit across trials and make results repeatable by seed.
+- Show cluster means and a PCA plot. Keep the original academic labels available as an explicit three-cluster option.
+- Add a synthetic student-score example and cover clustering, file import, and export with automated tests.
 
-### Added
-- Initial implementation of OK-Means algorithm combining K-Means with Simulated Annealing
-- PCA (Principal Component Analysis) for dimensionality reduction and visualization
-- Outlier detection mechanism
-- GUI interface for file selection and clustering execution
-- Scatter plot visualization using JFreeChart
-- Excel file support using Apache POI
-- Simulated Annealing optimization for improved clustering results
+## Original thesis project
 
-### Changed
-- Enhanced K-Means algorithm with optimization techniques
-- Improved visualization of clustering results
-- Better handling of academic performance data
-
-### Fixed
-- Various bugs in clustering algorithm
-- Memory management improvements
-- File reading and processing issues
-
-## Version 1.0.0 - Initial Release
-
-### Features
-- Basic K-Means clustering implementation
-- Simulated Annealing optimization
-- Data import from CSV and Excel files
-- Cluster visualization
-- Outlier detection
-- Academic performance categorization (Baik, Cukup, Kurang Baik)
+- The 2018 prototype provided a NetBeans desktop workflow with clustering, a simulated-annealing experiment, PCA visualization, and a text report.

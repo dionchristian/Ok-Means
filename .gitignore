@@ -42,3 +42,5 @@ test/output*.txt
 # Local configuration
 .settings/
 local.properties
+# Maven
+/target/
