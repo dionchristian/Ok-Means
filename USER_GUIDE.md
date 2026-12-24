@@ -16,18 +16,14 @@ OK-Means is a Java application that performs optimized clustering of academic pe
 ## Installation
 
 ### Prerequisites
-- Java 8 or higher
-- NetBeans IDE (recommended) or any Java IDE
+- Java 11 or higher
+- Apache Maven 3.x
 
 ### Setup
 1. Download or clone the repository
-2. Open the project in NetBeans IDE
-3. Ensure all required libraries are in the Library folder:
-   - Apache POI (for Excel files)
-   - JFreeChart (for visualization)
-   - Jama (for matrix operations)
-   - AbsoluteLayout (GUI layout)
-4. Build the project
+2. Run the test suite with `mvn test`
+3. Build the packaged JAR with `mvn package`
+4. Launch the application with `java -jar target/ok-means-1.0.0.jar`
 
 ## Getting Started
 

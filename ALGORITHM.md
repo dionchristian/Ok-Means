@@ -64,18 +64,18 @@ Parameters:
 
 ### 3. Energy Function
 
-The energy function is defined as:
+The energy function is the within-cluster Sum of Squared Errors (SSE):
 ```
-Energy = Number of Outliers
+Energy = sum over clusters k, sum over points x in C_k of ||x - mean_k||^2
 ```
 
-Lower energy indicates better clustering (fewer outliers detected).
+Lower energy indicates tighter, better-separated clusters.
 
 ### 4. Outlier Detection
 
 Outliers are identified using the formula:
 ```
-If distance(data_point, cluster_centroid) * 2 > StandardDeviation(cluster)
+If distance(data_point, cluster_mean) > 2 * StandardDeviation(cluster)
 Then mark as outlier
 ```
 

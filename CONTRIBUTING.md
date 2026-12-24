@@ -25,10 +25,9 @@ Thank you for your interest in contributing to OK-Means! This document provides 
 ## Development Setup
 
 1. Clone the repository
-2. Install Java 8 or higher
-3. Import the project into your IDE
-4. Add required dependencies from the Library folder
-5. Build and run the project
+2. Install Java 11 or higher and Apache Maven
+3. Build and verify tests with `mvn test`
+4. Package the application with `mvn package`
 
 ## Code Style
 
@@ -40,14 +39,15 @@ Thank you for your interest in contributing to OK-Means! This document provides 
 
 ## Project Structure
 
-- `src/ok/means/` - Core clustering algorithms
-- `src/Halaman/` - GUI components
-- `src/Penyimpanan/` - Data storage and transfer classes
-- `Library/` - External dependencies
+- `src/main/java/ok/means/` - Core clustering algorithms
+- `src/main/java/Halaman/` - GUI components
+- `src/main/java/Penyimpanan/` - Data storage and transfer classes
+- `src/test/java/ok/means/` - JUnit 4 unit and integration tests
+- `pom.xml` - Maven build and dependency configuration
 
 ## Testing
 
-- Test your changes thoroughly before submitting
+- Run `mvn test` to execute the unit and integration test suite
 - Ensure existing functionality remains intact
 - Add new tests for new features
 

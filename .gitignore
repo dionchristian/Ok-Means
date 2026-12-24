@@ -1,12 +1,13 @@
 # NetBeans
 build/
 dist/
-nbproject/private/
-nbproject/build-impl.xml
-nbproject/genfiles.properties
+nbproject/
 
 # IDE
 .idea/
+.vscode/
+.classpath
+.project
 *.iml
 *.ipr
 *.iws
@@ -31,14 +32,18 @@ temp/
 # Output files
 output.txt
 output*.txt
-*.txt
 Gambar/
 test/output.txt
 test/output*.txt
 
-# Compiled files (if not needed in repo)
+# Compiled files & archives
 *.class
+*.jar
 
 # Local configuration
 .settings/
 local.properties
+
+# Maven
+target/
+dependency-reduced-pom.xml
